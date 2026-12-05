@@ -14,13 +14,13 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Thomas Bischoff
-email:
+email: thomas.bischoff@protonmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
   line in _config.yml. It will appear in your document head meta (for
   Google search results) and in your feed.xml site description.
 twitter_username: username
-github_username: username
+github_username: thomas-bischoff
 minimal_mistakes_skin: default
 search: true
 
@@ -62,23 +62,22 @@ author:
   avatar : "/assets/images/bio-photo.jpg"
   bio    : ""
   links:
+    - label: "Mail"
+      icon: "fab fa-fw fa-envelope"
+      url: "mailto:thomas.bischoff@protonmail.com"  
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/thomas-bischoff-637112179/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/thomas-bischoff"      
     - label: "ORCID"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/my-orcid?orcid=0000-0001-6842-3075"
-
-# footer:
-#   links:
-#     - label: "LinkedIn"
-#       icon: "fab fa-fw fa-linkedin"
-#       url: "https://www.linkedin.com/in/thomas-bischoff-637112179/"
-#     - label: "ORCID"
-#       icon: "fab fa-fw fa-orcid"
-#       url: "https://orcid.org/my-orcid?orcid=0000-0001-6842-3075"
+    - label: "Google Scholar"
+      icon: "fab fa-fw fa-scholar"
+      url: "https://scholar.google.com/citations?hl=en&pli=1&user=l1XAa9sAAAAJ"
       
-
 defaults:
   # _posts
   - scope:
