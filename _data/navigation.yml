@@ -1,9 +1,14 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
+  - title: "Imaging"
+    url: /imaging/
+  - title: "Modelling"
+    url: /modelling/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: /cv/
   - title: "About"
     url: /about/
+  - title: "Links"
+    url: /links/
+    
