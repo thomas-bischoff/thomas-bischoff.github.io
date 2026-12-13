@@ -3,12 +3,11 @@ main:
     url: /imaging/
   - title: "Modelling"
     url: /modelling/
+  - title: "Links"
+    url: /links/
   - title: "Teaching"
     url: /teaching/
   - title: "CV"
     url: /cv/
   - title: "About"
     url: /about/
-  - title: "Links"
-    url: /links/
-    
